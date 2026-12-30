@@ -1,0 +1,10 @@
+version: 2
+updates:
+  - package-ecosystem: "docker"
+    directories:
+      - "/srcs/requirements/mariadb"
+      - "/srcs/requirements/nginx"
+      - "/srcs/requirements/wordpress"
+    schedule:
+      interval: "weekly"
+      day: "monday"
